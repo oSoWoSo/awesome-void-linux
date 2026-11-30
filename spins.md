@@ -13,6 +13,12 @@
   [SourceForge](https://sourceforge.net/projects/agarimos)  
   [git](https://github.com/agarimoslinux)
 
+- Akira Linux - (custom repo) Fast, lightweight, and rolling-release Linux distribution built for netrunners
+  DE: Kde  
+  `https://repo.akiralinux.org/current`*  
+  [homepage](https://akiralinux.org/)  
+  [templates](https://github.com/akira-linux/akira-packages)
+
 - BRGV-OS - Aims to facilitate developers, researchers and users to transitioning from Windows® or macOS® to Linux® by maintaining familiar operational habits and workflows.  
   DE:  
   [homepage](https://github.com/florintanasa/brgvos-void)  
@@ -123,12 +129,6 @@
   [Forum](https://forum.puppylinux.com/viewforum.php?f=180)  
   [SourceForge](https://sourceforge.net/projects/vpup)  
   [git](https://gitlab.com/djsumdog/voidup)
-
-- Vostock Linux - (custom repo) Hand-tuned kernel — delivering raw performance where it matters, with everything configured and ready to run out of the box
-  DE: Kde  
-  `https://repo.vostoklinux.org/current`*  
-  [homepage](https://vostoklinux.org)  
-  [templates](https://github.com/vostoklinux/vostok-packages)
 
 - Vyrm Linux - Lightweight, modern Linux distribution based on Void Linux, featuring the SonicDE desktop environment and the XLibre display server
   DE: SonicDE  

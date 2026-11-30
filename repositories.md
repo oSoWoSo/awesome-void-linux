@@ -4,6 +4,12 @@ Community repositories collected via `Community-Repositories-Collection` (CRC) m
 
 To add one: create `/etc/xbps.d/<name>.conf` with `repository=<URL>`.
 
+## akira - Akira Linux
+- Arches: `x86_64`
+- Homepage: https://github.com/akira-linux/akira-packages
+- Repository:
+  - `https://repo.akiralinux.org/current`
+
 ## black-hole - blackhole repository
 - Arches: `x86_64*`
 - Homepage: https://github.com/Event-Horizon-VL/blackhole-vl
@@ -152,12 +158,6 @@ To add one: create `/etc/xbps.d/<name>.conf` with `repository=<URL>`.
 - Homepage: https://codeberg.org/voiders-community/repository
 - Repository:
   - `https://repo.voiders.dev`
-
-## vostock - Vostock Linux repository
-- Arches: `x86_64`
-- Homepage: https://github.com/vostoklinux/vostok-packages
-- Repository:
-  - `https://repo.vostoklinux.org/current`
 
 ## xlibre - Xlibre repository by sofijacom
 - Arches: `x86_64`
