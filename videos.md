@@ -2,10 +2,10 @@
 
 Links to Void Linux related videos and creators.
 
-## Creators
+## YouTube
 
 - Void Linux Lab (YouTube channel) - https://www.youtube.com/channel/UCE-EkWolJq53sJY2WO9Hc0A
-- Jake@Linux (tutorials) - https://jpedmedia.com/tutorials/
+
 
 ## Installation and setup
 
@@ -23,4 +23,5 @@ Links to Void Linux related videos and creators.
 
 ## Articles about tools
 
+- Jake@Linux (tutorials) - https://jpedmedia.com/tutorials/
 - Void Linux Gets Runkit, a Friendly GUI for Managing runit Services - https://linuxiac.com/void-linux-gets-runkit-a-friendly-gui-for-managing-runit-services/
