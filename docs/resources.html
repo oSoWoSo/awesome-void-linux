@@ -122,17 +122,22 @@ channels</a></li>
 <li><a href="#tui" id="toc-tui">TUI</a></li>
 <li><a href="#gui" id="toc-gui">GUI</a></li>
 </ul></li>
-<li><a href="#runit-frontends" id="toc-runit-frontends">runit
+<li><a href="#runit-frontends" id="toc-runit-frontends">RUNIT
 frontends</a>
 <ul>
 <li><a href="#tui-1" id="toc-tui-1">TUI</a></li>
 <li><a href="#gui-1" id="toc-gui-1">GUI</a></li>
 </ul></li>
 <li><a href="#xbps-helpers" id="toc-xbps-helpers">XBPS helpers</a></li>
-<li><a href="#runit-helpers" id="toc-runit-helpers">runit
+<li><a href="#runit-helpers" id="toc-runit-helpers">RUNIT
 helpers</a></li>
+<li><a href="#whole-system-managagement-packages-services-and-more"
+id="toc-whole-system-managagement-packages-services-and-more">Whole
+system managagement (packages, services and more)</a></li>
 <li><a href="#sysman-alpha" id="toc-sysman-alpha">SysMan
 (Alpha)</a></li>
+<li><a href="#xbps-src-helpers" id="toc-xbps-src-helpers">XBPS-SRC
+helpers</a></li>
 </ul></li>
 </ul>
 </nav>
@@ -152,6 +157,8 @@ href="https://infradocs.voidlinux.org">https://infradocs.voidlinux.org</a></p></
 href="https://github.com/void-linux">https://github.com/void-linux</a></p></li>
 <li><p>void-packages (package templates) - <a
 href="https://github.com/void-linux/void-packages">https://github.com/void-linux/void-packages</a></p></li>
+<li><p>void buildbot (builds xbps packages) - <a
+href="https://build.voidlinux.org/">https://build.voidlinux.org/</a></p></li>
 <li><p>void-docs (handbook sources) - <a
 href="https://github.com/void-linux/void-docs">https://github.com/void-linux/void-docs</a></p></li>
 <li><p>void-mklive (live image builder) - <a
@@ -185,65 +192,72 @@ href="https://discord.gg/wnc7x9uaD9">https://discord.gg/wnc7x9uaD9</a></li>
 <li>Fluxer - <a
 href="https://fluxer.gg/WYws0ChU">https://fluxer.gg/WYws0ChU</a></li>
 </ul>
+<p>Projects mention below could are in various state of completness!</p>
 <h2 id="xbps-frontends">XBPS frontends</h2>
 <h3 id="tui">TUI</h3>
 <ul>
-<li>xbps-tui (lukeflo) - <a
-href="https://codeberg.org/lukeflo/xbps-tui">https://codeberg.org/lukeflo/xbps-tui</a></li>
-<li>xbps-tui (linuxfan) - <a
-href="https://codeberg.org/linuxfan/xbps-tui">https://codeberg.org/linuxfan/xbps-tui</a></li>
-<li>xbps-tui (voidlinux-utils) - <a
-href="https://gitlab.com/voidlinux-utils/xbps-tui">https://gitlab.com/voidlinux-utils/xbps-tui</a></li>
+<li>fuzzypkg - <a
+href="https://github.com/zdykstra/fuzzypkg">https://github.com/zdykstra/fuzzypkg</a></li>
 <li>lazypm - <a
 href="https://github.com/navazjm/lazypm">https://github.com/navazjm/lazypm</a></li>
+<li>xbps-tui - <a
+href="https://codeberg.org/linuxfan/xbps-tui">https://codeberg.org/linuxfan/xbps-tui</a></li>
 </ul>
 <h3 id="gui">GUI</h3>
 <ul>
-<li>octoxbps (Qt) - <a
-href="https://github.com/aarnt/octoxbps">https://github.com/aarnt/octoxbps</a></li>
-<li>Caerus (GTK4) - <a
+<li>Caerus - GTK4 - <a
 href="https://github.com/mendescotta/Caerus">https://github.com/mendescotta/Caerus</a></li>
-<li>nebula-gtk - <a
-href="https://github.com/Letdown2491/nebula-gtk">https://github.com/Letdown2491/nebula-gtk</a></li>
-<li>iruka-xbps - <a
+<li>iruka-xbps - GTK3 - <a
 href="https://github.com/javiercplus/iruka-xbps">https://github.com/javiercplus/iruka-xbps</a></li>
-<li>xbps-basic-gui - <a
-href="https://github.com/LearnixOS/xbps-basic-gui">https://github.com/LearnixOS/xbps-basic-gui</a></li>
+<li>kxbps - QT6 - <a
+href="https://github.com/Khame/kxbps">https://github.com/Khame/kxbps</a></li>
+<li>nebula-gtk - GTK4 - <a
+href="https://github.com/Letdown2491/nebula-gtk">https://github.com/Letdown2491/nebula-gtk</a></li>
+<li>octoxbps - QT6 - <a
+href="https://github.com/aarnt/octoxbps">https://github.com/aarnt/octoxbps</a></li>
 </ul>
-<h2 id="runit-frontends">runit frontends</h2>
+<h2 id="runit-frontends">RUNIT frontends</h2>
 <h3 id="tui-1">TUI</h3>
 <ul>
-<li>vsv (manage and view runit services) - <a
-href="https://github.com/bahamas10/vsv">https://github.com/bahamas10/vsv</a></li>
-<li>svctl (interactive runit controller) - <a
-href="https://github.com/KenjiTakahashi/svctl">https://github.com/KenjiTakahashi/svctl</a></li>
-<li>runitctl (CLI utility) - <a
+<li>runitctl - <a
 href="https://crates.io/crates/runitctl">https://crates.io/crates/runitctl</a></li>
 <li>Runit Service Manager - <a
 href="https://github.com/Sbatushe/Runit-Service-Manager">https://github.com/Sbatushe/Runit-Service-Manager</a></li>
+<li>vsv - <a
+href="https://github.com/bahamas10/vsv">https://github.com/bahamas10/vsv</a></li>
+<li>svctl - <a
+href="https://github.com/KenjiTakahashi/svctl">https://github.com/KenjiTakahashi/svctl</a></li>
 </ul>
 <h3 id="gui-1">GUI</h3>
 <ul>
-<li>Runkit (GTK4) - <a
+<li>Runkit - GTK4 - <a
 href="https://github.com/Letdown2491/runkit">https://github.com/Letdown2491/runkit</a></li>
-<li>qrunsvmgr (Qt6 service manager) - <a
+<li>qrunsvmgr - QT6 - <a
 href="https://codeberg.org/ItsZariep/qrunsvmgr">https://codeberg.org/ItsZariep/qrunsvmgr</a></li>
+<li>void-softwarestore - <a
+href="https://codeberg.org/pinguin-tv/void-softwarestore">https://codeberg.org/pinguin-tv/void-softwarestore</a></li>
 </ul>
 <h2 id="xbps-helpers">XBPS helpers</h2>
 <ul>
-<li>vbm (Void build/package helper) - <a
+<li>vbm (fork of vpm) - <a
 href="https://codeberg.org/oSoWoSo/vbm">https://codeberg.org/oSoWoSo/vbm</a></li>
-<li>vote (Void package helper) - <a
-href="https://codeberg.org/oSoWoSo/vote">https://codeberg.org/oSoWoSo/vote</a></li>
-<li>xut (build/install packages from abyss-packages templates) - <a
-href="https://codeberg.org/mobinmob/xut">https://codeberg.org/mobinmob/xut</a></li>
+<li>vpm - <a
+href="https://codeberg.org/armin/vpm">https://codeberg.org/armin/vpm</a></li>
 </ul>
-<h2 id="runit-helpers">runit helpers</h2>
+<h2 id="runit-helpers">RUNIT helpers</h2>
 <ul>
 <li>sv-helper (runit admin utilities) - <a
 href="https://github.com/rubyists/sv-helper">https://github.com/rubyists/sv-helper</a></li>
 <li>svlog (socklog viewer) - <a
 href="https://github.com/pascal-huber/svlog">https://github.com/pascal-huber/svlog</a></li>
+</ul>
+<h2 id="whole-system-managagement-packages-services-and-more">Whole
+system managagement (packages, services and more)</h2>
+<ul>
+<li>Sysentra - <a
+href="https://github.com/nerdyslacker/Sysentra">https://github.com/nerdyslacker/Sysentra</a></li>
+<li>Voidbleed - <a
+href="https://github.com/Borderliner/voidbleed-control">https://github.com/Borderliner/voidbleed-control</a></li>
 </ul>
 <h2 id="sysman-alpha">SysMan (Alpha)</h2>
 <ul>
@@ -256,6 +270,13 @@ GUI and TUI for</li>
 <li>runit user and system services</li>
 <li>users and groups</li>
 <li>virtual machines</li>
+</ul>
+<h2 id="xbps-src-helpers">XBPS-SRC helpers</h2>
+<ul>
+<li>vote - <a
+href="https://codeberg.org/oSoWoSo/vote">https://codeberg.org/oSoWoSo/vote</a></li>
+<li>xut (build/install packages from community templates) - <a
+href="https://codeberg.org/mobinmob/xut">https://codeberg.org/mobinmob/xut</a></li>
 </ul>
 <script>
 (function () {
