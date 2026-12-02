@@ -17,3 +17,5 @@ Links below pointing to files in GitHub repository, on website use buttons above
 ## related [videos/creators](https://github.com/oSoWoSo/awesome-void-linux/edit/main/videos.md)
 
 ## Extended Void Linux [documentation](https://github.com/oSoWoSo/awesome-void-linux/edit/main/documentation.md)
+
+## Void Linux [stars](https://github.com/oSoWoSo/awesome-void-linux/blob/main/stars.md) from my awesome-stars list
