@@ -3,13 +3,13 @@
 Curated list of official and community Void Linux resources.
 
 ## Official
-
 - Void Linux homepage - https://voidlinux.org
 - The Void Linux Handbook - https://docs.voidlinux.org
 - Void Linux manpages - https://man.voidlinux.org
 - InfraDocs (Void systems management) - https://infradocs.voidlinux.org
 - GitHub organization - https://github.com/void-linux
 - void-packages (package templates) - https://github.com/void-linux/void-packages
+- void buildbot (builds xbps packages) - https://build.voidlinux.org/
 - void-docs (handbook sources) - https://github.com/void-linux/void-docs
 - void-mklive (live image builder) - https://github.com/void-linux/void-mklive
 - void-installer - https://github.com/void-linux/void-installer
@@ -31,47 +31,46 @@ Curated list of official and community Void Linux resources.
 - Matrix help - #voidlinux-help:matrix.org
 - Fluxer - https://fluxer.gg/WYws0ChU
 
+Projects mention below could are in various state of completness!
+
 ## XBPS frontends
 
 ### TUI
-
-- xbps-tui (lukeflo) - https://codeberg.org/lukeflo/xbps-tui
-- xbps-tui (linuxfan) - https://codeberg.org/linuxfan/xbps-tui
-- xbps-tui (voidlinux-utils) - https://gitlab.com/voidlinux-utils/xbps-tui
+- fuzzypkg - https://github.com/zdykstra/fuzzypkg
 - lazypm - https://github.com/navazjm/lazypm
+- xbps-tui - https://codeberg.org/linuxfan/xbps-tui
 
 ### GUI
+- Caerus - GTK4 - https://github.com/mendescotta/Caerus
+- iruka-xbps - GTK3 - https://github.com/javiercplus/iruka-xbps
+- kxbps - QT6 - https://github.com/Khame/kxbps
+- nebula-gtk - GTK4 - https://github.com/Letdown2491/nebula-gtk
+- octoxbps - QT6 - https://github.com/aarnt/octoxbps
 
-- octoxbps (Qt) - https://github.com/aarnt/octoxbps
-- Caerus (GTK4) - https://github.com/mendescotta/Caerus
-- nebula-gtk - https://github.com/Letdown2491/nebula-gtk
-- iruka-xbps - https://github.com/javiercplus/iruka-xbps
-- xbps-basic-gui - https://github.com/LearnixOS/xbps-basic-gui
-
-## runit frontends
+## RUNIT frontends
 
 ### TUI
-
-- vsv (manage and view runit services) - https://github.com/bahamas10/vsv
-- svctl (interactive runit controller) - https://github.com/KenjiTakahashi/svctl
-- runitctl (CLI utility) - https://crates.io/crates/runitctl
+- runitctl - https://crates.io/crates/runitctl
 - Runit Service Manager - https://github.com/Sbatushe/Runit-Service-Manager
+- vsv - https://github.com/bahamas10/vsv
+- svctl - https://github.com/KenjiTakahashi/svctl
 
 ### GUI
-
-- Runkit (GTK4) - https://github.com/Letdown2491/runkit
-- qrunsvmgr (Qt6 service manager) - https://codeberg.org/ItsZariep/qrunsvmgr
+- Runkit - GTK4 - https://github.com/Letdown2491/runkit
+- qrunsvmgr - QT6 - https://codeberg.org/ItsZariep/qrunsvmgr
+- void-softwarestore - https://codeberg.org/pinguin-tv/void-softwarestore
 
 ## XBPS helpers
+- vbm (fork of vpm) - https://codeberg.org/oSoWoSo/vbm
+- vpm - https://codeberg.org/armin/vpm
 
-- vbm (Void build/package helper) - https://codeberg.org/oSoWoSo/vbm
-- vote (Void package helper) - https://codeberg.org/oSoWoSo/vote
-- xut (build/install packages from abyss-packages templates) - https://codeberg.org/mobinmob/xut
-
-## runit helpers
-
+## RUNIT helpers
 - sv-helper (runit admin utilities) - https://github.com/rubyists/sv-helper
 - svlog (socklog viewer) - https://github.com/pascal-huber/svlog
+
+## Whole system managagement (packages, services and more)
+- Sysentra - https://github.com/nerdyslacker/Sysentra
+- Voidbleed - https://github.com/Borderliner/voidbleed-control
 
 ## SysMan (Alpha)
 - SysMan (system manager) - https://github.com/oSoWoSo/SysMan  
@@ -82,3 +81,7 @@ GUI and TUI for
 - runit user and system services
 - users and groups
 - virtual machines
+
+## XBPS-SRC helpers
+- vote - https://codeberg.org/oSoWoSo/vote
+- xut (build/install packages from community templates) - https://codeberg.org/mobinmob/xut
