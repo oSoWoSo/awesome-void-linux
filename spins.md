@@ -77,6 +77,12 @@
   [homepage](https://hotodogo.com/lyargoos)  
   [SourceForge](https://sourceforge.net/projects/lyargoos)
 
+- Nateli Linux - Fast, minimal Linux for laptops and desktops, built on Void Linux  
+  DE: Driftwm Sway River Niri Plasma Cinnamon Xfce Lxqt  
+  [git](https://github.com/ddddaaaattttoooo/nateli)  
+  [SourceForge](https://sourceforge.net/projects/nateli)  
+  [Discord](https://discord.gg/gr4uwUyYTG)
+
 - NekoVoid - Void Linux's stability and minimalism with modern desktop functionality. Ships with a custom Kasha installer, and X.Org or Xlibre display servers  
   DE: Mate  
   [homepage](https://neko-void.sourceforge.io)  
@@ -123,6 +129,14 @@
   [git](https://github.com/T4n-Labs)  
   [vur](https://t4n-labs.github.io/vur-web/#home)  
   [templates](https://github.com/T4n-Labs/vur)
+
+- Toren Linux - Opinionated premium Linux workstation with power  
+  DE: Hyprland with Quickshell  
+  [git](https://github.com/mohitjoer/Toren-Linux)  
+  [SourceForge](https://sourceforge.net/projects/toren-linux)
+
+- vix - Very secure Linux distribution which uses Void rootfs and Nix package manager  
+  [git](https://github.com/vix-project/vix)
 
 - VoidPup - Version of Puppy Linux built using Void Linux packages  
   DE: Jwm  
